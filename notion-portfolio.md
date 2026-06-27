@@ -86,7 +86,7 @@ Delivered customer lifecycle analytics, campaign optimization, dashboards, no-co
 
 ## Contact
 
-- Email: 627822708@qq.com
+- Email: yaow1211@gmail.com
 - LinkedIn: Replace with your LinkedIn profile URL.
 - Resume: Replace with your resume PDF URL.
 
